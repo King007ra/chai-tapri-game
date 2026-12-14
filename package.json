@@ -1,0 +1,16 @@
+{
+  "name": "chai-tapri-3d-empire",
+  "version": "7.0.0",
+  "private": true,
+  "description": "Chai Tapri 3D Empire - Offline Android Edition",
+  "scripts": {
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2"
+  }
+}

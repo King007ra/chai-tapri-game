@@ -1,0 +1,9 @@
+{
+  "appId": "com.desichai3d.tapriempire",
+  "appName": "Chai Tapri Empire",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#17232b",
+    "allowMixedContent": false
+  }
+}
